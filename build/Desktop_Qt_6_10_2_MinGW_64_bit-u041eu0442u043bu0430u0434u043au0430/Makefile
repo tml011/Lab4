@@ -199,30 +199,6 @@ lab4_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\lab4_autogen.dir\build.make CMakeFiles/lab4_autogen.dir/build
 .PHONY : lab4_autogen/fast
 
-ccircle.obj: ccircle.cpp.obj
-.PHONY : ccircle.obj
-
-# target to build an object file
-ccircle.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lab4.dir\build.make CMakeFiles/lab4.dir/ccircle.cpp.obj
-.PHONY : ccircle.cpp.obj
-
-ccircle.i: ccircle.cpp.i
-.PHONY : ccircle.i
-
-# target to preprocess a source file
-ccircle.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lab4.dir\build.make CMakeFiles/lab4.dir/ccircle.cpp.i
-.PHONY : ccircle.cpp.i
-
-ccircle.s: ccircle.cpp.s
-.PHONY : ccircle.s
-
-# target to generate assembly for a file
-ccircle.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\lab4.dir\build.make CMakeFiles/lab4.dir/ccircle.cpp.s
-.PHONY : ccircle.cpp.s
-
 lab4_autogen/mocs_compilation.obj: lab4_autogen/mocs_compilation.cpp.obj
 .PHONY : lab4_autogen/mocs_compilation.obj
 
@@ -334,9 +310,6 @@ help:
 	@echo ... lab4_autogen
 	@echo ... lab4_autogen_timestamp_deps
 	@echo ... lab4
-	@echo ... ccircle.obj
-	@echo ... ccircle.i
-	@echo ... ccircle.s
 	@echo ... lab4_autogen/mocs_compilation.obj
 	@echo ... lab4_autogen/mocs_compilation.i
 	@echo ... lab4_autogen/mocs_compilation.s
